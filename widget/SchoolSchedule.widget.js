@@ -13,7 +13,7 @@
 // ============================================================
 
 // Адрес веб-приложения. По нажатию на виджет откроется оно.
-const APP_URL = 'https://example.com/schoolschedule/';
+const APP_URL = 'https://amedronta342299-ai.github.io/schoolschedule/';
 const FILE_NAME = 'schedule.json';
 
 // Запасное расписание, если файл ещё не экспортирован
